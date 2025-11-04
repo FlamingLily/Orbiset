@@ -1,0 +1,1 @@
+The mountain fortress of the [[Rhogar Empire]], unceded and secure since [[Nadarr]] first took it over. Founding place of the [[Nadarr Empire]]

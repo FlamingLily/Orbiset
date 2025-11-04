@@ -1,0 +1,1 @@
+[[Guildsman 54]]'s bar.

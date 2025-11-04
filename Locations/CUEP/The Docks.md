@@ -1,0 +1,1 @@
+Territory in the [[Capilis Underground Expansion Project]], held by [[The Shroud]]. Characterised by a large amount of shantytowns and poorly constructed huts. However, the population seems happier than in other gangs.

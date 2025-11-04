@@ -1,0 +1,5 @@
+---
+Quest Giver:
+Location:
+Reward:
+---

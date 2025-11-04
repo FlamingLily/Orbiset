@@ -1,0 +1,1 @@
+Tavern owned by [[Kosef Bretson]], found in [[Eastsham Creek Village]].

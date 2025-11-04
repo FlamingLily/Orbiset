@@ -1,0 +1,1 @@
+Summoned by pacts with [[Demon]]s and [[Human]]s.

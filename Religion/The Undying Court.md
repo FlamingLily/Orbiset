@@ -1,0 +1,1 @@
+Court of immortal [[Elf]]s found in the [[Feywild]], patrons of [[House Galanodel]] and more personally, [[Orina Galanodel]]

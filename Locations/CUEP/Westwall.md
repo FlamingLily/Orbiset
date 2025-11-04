@@ -1,0 +1,1 @@
+A territory in the [[Capilis Underground Expansion Project]], controlled by [[Aquifer]]. The prosperous territory, and one that most of Aquifer's security personnel reside in. Well maintained, but certainly not lacking in patrols any more than the other districts.

@@ -1,0 +1,1 @@
+[[Inferat]] completes the ritual with the [[Forgeworn Core]] and ascends to Godhood, shattering the [[Ethereal Plane]] in the process.

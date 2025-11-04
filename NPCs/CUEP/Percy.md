@@ -1,0 +1,1 @@
+The reanimated skeletal assistant of [[Sam Dandyshine]]. Revived by an artefact implanted in the ribcage, made by [[Dibregack Gilfarkack]].

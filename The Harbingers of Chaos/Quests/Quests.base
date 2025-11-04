@@ -1,0 +1,34 @@
+formulas:
+  Untitled: 1 + 2
+  Untitled 2: ""
+properties:
+  note.Date Finalised:
+    displayName: Date Finalised/Updated
+  file.name:
+    displayName: Quest
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.path.startsWith("The Harbingers of Chaos/Quests")
+        - file.ext == "md"
+    order:
+      - file.name
+      - Quest Giver
+      - Date Given
+      - Location
+      - Reward
+      - Date Finalised/Updated
+      - Status
+    sort:
+      - property: Date Given
+        direction: ASC
+      - property: Date Finalised/Updated
+        direction: ASC
+    columnSize:
+      note.Quest Giver: 152
+      note.Date Given: 201
+      note.Location: 257
+      note.Reward: 239
+      note.Date Finalised/Updated: 197

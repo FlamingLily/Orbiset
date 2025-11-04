@@ -1,0 +1,1 @@
+Capital of the [[Emirate of Alkharahia]], and home to the Emira's Palace

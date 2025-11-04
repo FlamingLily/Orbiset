@@ -1,0 +1,3 @@
+A holy order of paladins and clerics in the [[Capilis Underground Expansion Project]], headquartered in their temple in [[Wesdig]].
+
+Faithful to [[Zivon]], the Order is the only, and the best, medical care available in the Project. Militant and charitable, the Order roams the streets, chasing down disturbances and saving as many lives as they possibly can. They can, and often do, defend themselves with extreme force, but never lethal- if they can help it.

@@ -1,0 +1,170 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:Organisations  ",
+      "color": {
+        "a": 1,
+        "rgb": 6907647
+      }
+    },
+    {
+      "query": "path:Religion  ",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    },
+    {
+      "query": "path:Locations  ",
+      "color": {
+        "a": 1,
+        "rgb": 11657298
+      }
+    },
+    {
+      "query": "path:NPCs  ",
+      "color": {
+        "a": 1,
+        "rgb": 15303166
+      }
+    },
+    {
+      "query": "path:\"History & Codex\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 8847062
+      }
+    },
+    {
+      "query": "path:Items  ",
+      "color": {
+        "a": 1,
+        "rgb": 5419488
+      }
+    },
+    {
+      "query": "path:\"Player Notes/Casia Russo\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16749824
+      }
+    },
+    {
+      "query": "file:\"Casia Russo\"",
+      "color": {
+        "a": 1,
+        "rgb": 16749850
+      }
+    },
+    {
+      "query": "path:\"Player Notes/Uthemar Goltorah\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 7536895
+      }
+    },
+    {
+      "query": "file:\"Uthemar Goltorah\"",
+      "color": {
+        "a": 1,
+        "rgb": 6684927
+      }
+    },
+    {
+      "query": "path:\"Player Notes/Spookums\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 4657664
+      }
+    },
+    {
+      "query": "file:\"Spookums.\"",
+      "color": {
+        "a": 1,
+        "rgb": 4002304
+      }
+    },
+    {
+      "query": "path:\"Player Notes/Orina Galanodel\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16514816
+      }
+    },
+    {
+      "query": "file:\"Orina Galanodel\"",
+      "color": {
+        "a": 1,
+        "rgb": 16514816
+      }
+    },
+    {
+      "query": "[\"status\":\"Failed\"]",
+      "color": {
+        "a": 1,
+        "rgb": 16711680
+      }
+    },
+    {
+      "query": "[\"status\":\"Complete\"]",
+      "color": {
+        "a": 1,
+        "rgb": 65280
+      }
+    },
+    {
+      "query": "[\"status\":\"In Progress\"]",
+      "color": {
+        "a": 1,
+        "rgb": 16756224
+      }
+    },
+    {
+      "query": "[\"status\":\"Pending\"]",
+      "color": {
+        "a": 1,
+        "rgb": 255
+      }
+    },
+    {
+      "query": "[\"status\":\"Awaiting Further\"]",
+      "color": {
+        "a": 1,
+        "rgb": 11403519
+      }
+    },
+    {
+      "query": "[\"status\":\"Redeemable\"]",
+      "color": {
+        "a": 1,
+        "rgb": 10092288
+      }
+    },
+    {
+      "query": "path:\"The Harbingers of Chaos\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16711901
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -3,
+  "nodeSizeMultiplier": 0.763541666666667,
+  "lineSizeMultiplier": 1.65677083333333,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 280,
+  "scale": 0.5416385538669176,
+  "close": true
+}

@@ -1,0 +1,1 @@
+A metalworks and weapon store in [[Steelworker's Pass]], raided by the [[Harbingers of Chaos]].

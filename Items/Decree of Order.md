@@ -1,0 +1,1 @@
+A crossbow that uses [[Nullmagic]] to delete the souls of the dead

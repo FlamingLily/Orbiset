@@ -1,0 +1,1 @@
+One of the [[Dwarvern Clans]], the one that [[Ugg]] once belonged to. Made the [[Forgeworn Core]].

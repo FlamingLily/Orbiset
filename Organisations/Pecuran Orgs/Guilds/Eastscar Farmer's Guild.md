@@ -1,0 +1,1 @@
+A guild that formerly owned much of the farmland around the city of [[Eastscar]], such as that found around [[Eastsham Creek Village]]. Presumed destroyed alongside [[Eastscar]].

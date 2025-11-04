@@ -1,0 +1,1 @@
+The eldest of the [[Dwarvern Clans]], attetmpting to steer the race in somewhat of a unified direction.

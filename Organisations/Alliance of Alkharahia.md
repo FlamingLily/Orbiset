@@ -1,0 +1,1 @@
+The first major nation in [[Orbiset]], founded on [[Pelagum]] and 

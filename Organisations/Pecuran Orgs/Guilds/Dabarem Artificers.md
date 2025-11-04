@@ -1,0 +1,1 @@
+Pecura's primary, and only, Artificery guild - owing to the relative newness of the field in the [[Republic of Pecura]].

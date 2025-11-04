@@ -1,0 +1,308 @@
+{
+  "main": {
+    "id": "e7a0a7938542e54a",
+    "type": "split",
+    "children": [
+      {
+        "id": "9dc191552dce4460",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2dea5113e10a4727",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "807d53c791bcb9c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "History & Codex/Pecuran Calendar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Pecuran Calendar"
+            }
+          },
+          {
+            "id": "e74e9fa7b59e2138",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Harbingers of Chaos/Quests/Harbingers - Rescue Ulric Talon.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Harbingers - Rescue Ulric Talon"
+            }
+          },
+          {
+            "id": "3b1e1e00294e2af3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Harbingers of Chaos/Quests/Harbingers - Destroy a Golteponr Shipment.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Harbingers - Destroy a Golteponr Shipment"
+            }
+          },
+          {
+            "id": "32b8fb8d930d6295",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "History & Codex/Timeline.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Timeline"
+            }
+          },
+          {
+            "id": "fe983d398ad45d76",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Harbingers of Chaos/Quests/Harbingers - Investigate Death of Storekeep.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Harbingers - Investigate Death of Storekeep"
+            }
+          },
+          {
+            "id": "322db8e39de05166",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Harbingers of Chaos/Casia Russo.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Casia Russo"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c0ec400730c3b7e6",
+    "type": "split",
+    "children": [
+      {
+        "id": "a6a013b9b39a68c5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b1d111197d286179",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cc7f4aeaf5d01802",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "29c1110d6bbefe6c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "dd6533a0f529b307",
+    "type": "split",
+    "children": [
+      {
+        "id": "0de092d97989cd24",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dc42ee87ef22224a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "The Harbingers of Chaos/Quests/Harbingers - Rescue Ulric Talon.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Harbingers - Rescue Ulric Talon"
+            }
+          },
+          {
+            "id": "33e1b8adcd28ca23",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "The Harbingers of Chaos/Quests/Harbingers - Rescue Ulric Talon.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Harbingers - Rescue Ulric Talon"
+            }
+          },
+          {
+            "id": "55f120415912d2bc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "The Harbingers of Chaos/Quests/Harbingers - Rescue Ulric Talon.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Harbingers - Rescue Ulric Talon"
+            }
+          },
+          {
+            "id": "7228745016e53677",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 298.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "random-note:Open random note": false,
+      "publish:Publish changes...": false
+    }
+  },
+  "active": "b1d111197d286179",
+  "lastOpenFiles": [
+    "README.md",
+    "The Harbingers of Chaos/Gondo.md",
+    "The Harbingers of Chaos/Casia Russo.md",
+    "Assets/cuep2.png",
+    "Assets/MapOfEastscar.png",
+    "Assets/MapOfEastshamCreek.png",
+    "Assets/MapOfOrbiset.png",
+    "Assets/MapOfPecura.png",
+    "History & Codex/Timeline.md",
+    "Assets/Player Notes",
+    "Locations/CUEP/Capilis Underground Expansion Project.md",
+    "Locations/Orbiset/Orbiset.md",
+    "Religion/Sica Holy Council.md",
+    "The Harbingers of Chaos/Quests/Harbingers - Rescue Ulric Talon.md",
+    "The Harbingers of Chaos/Quests/Quests.base",
+    "History & Codex/Pecuran Calendar.md",
+    "The Harbingers of Chaos/Quests/Harbingers - Find Sam Dandyshine.md",
+    "The Harbingers of Chaos/Quests/Harbingers - Investigate Death of Storekeep.md",
+    "The Harbingers of Chaos/Quests/Harbingers - Clear the Serpent's hold.md",
+    "The Harbingers of Chaos/Quests/Harbingers - Destroy a Golteponr Shipment.md",
+    "Invalid date.md",
+    "Untitled 1.md",
+    "The Harbingers of Chaos/Quests/Spookums - Share Apple Pie.md",
+    "The Harbingers of Chaos/Quests/Orina - Survive the Galanodel Estate.md",
+    "The Harbingers of Chaos/Quests/Harbingers - Escape the Debtor's Foundry.md",
+    "3217-06-09.md",
+    "The Harbingers of Chaos/Formerly/Spookums.md",
+    "The Harbingers of Chaos/Quests/Harbingers - Inform the Capital.md",
+    "History & Codex/History",
+    "History & Codex/Races/Sprite.md",
+    "NPCs/Falael Lioxys.md",
+    "Assets/Template/Quest.md",
+    "The Harbingers of Chaos/Harbingers of Chaos.md",
+    "Assets/Template",
+    "The Harbingers of Chaos/Quests/Incomplete",
+    "The Harbingers of Chaos/Quests/Complete",
+    "The Harbingers of Chaos/Quests",
+    "Player Notes/Orina Galanodel/Rolen Holdmane.md",
+    "Assets/Player Notes/CrazySpiderbitch.png",
+    "Assets/Pasted image 20250827210610.png",
+    "Assets/Player Notes/GalanodelGuardNotes.png",
+    "Assets/Player Notes/ZinonaNotes.png",
+    "Assets/Player Notes/CatrisNotes.png",
+    "Player Notes/Casia Russo",
+    "Player Notes/Casia Russo/D&D - Casia Russo.pdf",
+    "Player Notes/Uthemar Goltorah/Brumwalwen",
+    "Untitled.canvas"
+  ]
+}

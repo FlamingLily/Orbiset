@@ -1,0 +1,1 @@
+Summoned by [[Dragonborn]] to support the war effort.

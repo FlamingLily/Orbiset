@@ -1,0 +1,1 @@
+Magic trinkets store run by [[A. Gnelmel]]. Originally founded in [[Eastscar]] but since has become a travelling merchant.

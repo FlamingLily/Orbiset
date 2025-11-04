@@ -1,0 +1,1 @@
+A letter to the [[Pecuran Council of Representatives]], informing them of [[Eastscar]]'s destruction, written by [[Camama Tibayan]].

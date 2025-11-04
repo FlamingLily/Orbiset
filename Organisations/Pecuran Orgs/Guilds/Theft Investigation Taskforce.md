@@ -1,0 +1,1 @@
+A taskforce under the [[Eastscar Mining Guild]].

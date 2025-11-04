@@ -1,0 +1,1 @@
+A territory in the [[Capilis Underground Expansion Project]], controlled by [[The Shroud]]. Most developed of their territories, with actual constructed houses, as opposed to shanty towns and cargo crates.
